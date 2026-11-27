@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>විශාඛා පෙර පාසල | මුල් පිටුව</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="logo">
+        <span class="logo-badge">විශාඛා</span>
+        <div>
+          <h1>විශාඛා පෙර පාසල</h1>
+          <p>ආදරය, ආරක්ෂාව සහ නිර්මාණශීලී අනාගතයක්</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html" class="active">මුල් පිටුව</a>
+        <a href="about.html">අප ගැන</a>
+        <a href="#programs">වැඩසටහන්</a>
+        <a href="#contact">සම්බන්ධ වන්න</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">ළමා සංවර්ධන මධ්‍යස්ථානය</span>
+        <h2>ඔබේ දරුවාගේ පළමු අධ්‍යාපන පියවර ආරක්ෂිතව සහ සතුටින් ආරම්භ කරමු</h2>
+        <p>
+          විශාඛා පෙර පාසල මගින් වයස අවුරුදු 2½ සිට 5 දක්වා දරුවන්ගේ භාෂා කුසලතා,
+          නිර්මාණශීලීත්වය, සමාජශීලීභාවය සහ මූලික දැනුම ක්‍රීඩාශීලී පරිසරයක් තුළ
+          වර්ධනය කරනු ලැබේ.
+        </p>
+        <div class="hero-actions">
+          <a href="about.html" class="btn btn-primary">වැඩිදුර විස්තර</a>
+          <a href="#contact" class="btn btn-outline">ඇතුළත් වීමට විමසන්න</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>පෙර පාසලේ විශේෂාංග</h3>
+        <ul>
+          <li>පළපුරුදු සහ සෙනෙහෙබර ගුරු මණ්ඩලයක්</li>
+          <li>ආරක්ෂිත සහ ළමා හිතකාමී පන්ති කාමර</li>
+          <li>සංගීතය, චිත්‍ර, කතන්දර සහ එළිමහන් ක්‍රීඩා</li>
+          <li>දෙමාපිය - ගුරු සුහද සාකච්ඡා</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h3>අපගේ ඉගෙනුම් වැඩසටහන්</h3>
+        <p>දරුවන්ගේ වයසට සහ හැකියාවන්ට ගැළපෙන පරිදි සකස් කළ වැඩසටහන්</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <h4>පුංචි පැටව් (Play Group)</h4>
+          <p>වයස අවුරුදු 2½ – 3½ අතර දරුවන් සඳහා ක්‍රීඩා, ගීත, වර්ණ හඳුනාගැනීම සහ සමාජ ඇසුර.</p>
+        </article>
+
+        <article class="card">
+          <h4>මූලික අධ්‍යාපනය (Pre-School)</h4>
+          <p>වයස අවුරුදු 3½ – 4½ අතර දරුවන් සඳහා අකුරු, ඉලක්කම්, කතන්දර සහ චිත්‍ර කලාව.</p>
+        </article>
+
+        <article class="card">
+          <h4>පාසල් සූදානම (Preparatory)</h4>
+          <p>වයස අවුරුදු 4½ – 5+ අතර දරුවන් ප්‍රාථමික පාසලට සූදානම් කිරීමේ සමබර වැඩසටහන.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section soft-bg">
+    <div class="container contact-box">
+      <div>
+        <h3>සම්බන්ධ වීමට</h3>
+        <p>දරුවා ඇතුළත් කිරීම හෝ වැඩිදුර තොරතුරු දැනගැනීම සඳහා පහත විස්තර භාවිත කරන්න.</p>
+      </div>
+      <div class="contact-details">
+        <p><strong>ලිපිනය:</strong> ප්‍රධාන මාවත, කොළඹ</p>
+        <p><strong>දුරකථන:</strong> 011-2345678</p>
+        <p><strong>විද්‍යුත් තැපෑල:</strong> info@vishakhapreschool.lk</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 විශාඛා පෙර පාසල. සියලුම හිමිකම් ඇවිරිණි.</p>
+      <div>
+        <a href="index.html">මුල් පිටුව</a> |
+        <a href="about.html">අප ගැන</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
